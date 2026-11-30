@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-30T20:54:11.411Z",
+  "examples": 252,
+  "checks": [
+    {
+      "name": "Fail-closed: no payload is sent when the on-device scan is unavailable",
+      "held": true,
+      "detail": "252 inputs, 0 payload-sent events, 0 prompts on the wire, 141 payloads held for optional review"
+    },
+    {
+      "name": "Audit trail itself contains no labelled private value and no payload text",
+      "held": true,
+      "detail": "0 found in string fields; fields kept: at, chunks, claimId, detections, fingerprint, gate, inputId, mode, rawChars, reason, route, scannedChars, status, totalChars, type"
+    },
+    {
+      "name": "Even after a certified Firebase ONLY_ON_DEVICE scan, nothing is sent without explicit approval",
+      "held": true,
+      "detail": "252 inputs, 134 payloads held for approval, 0 sent, 0 prompts on the wire"
+    },
+    {
+      "name": "Every payload offered for approval comes from an input whose ENTIRE text was scanned on device (chunked)",
+      "held": true,
+      "detail": "134 offered; 1 inputs needed more than one scan chunk"
+    },
+    {
+      "name": "Given a correct scan, no labelled private string appears in any payload offered for approval (SIMULATED oracle scan)",
+      "held": true,
+      "detail": "0 leaked strings in 134 payloads"
+    },
+    {
+      "name": "Approved payload (shown to the user) is byte-identical to the JSON sent; tampered approvals are rejected; every send is logged as user-approved",
+      "held": true,
+      "detail": "134 approvals, 0 mismatches"
+    }
+  ]
+}

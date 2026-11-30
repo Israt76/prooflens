@@ -1,0 +1,83 @@
+[
+  {
+    "split": "stress",
+    "file": "frozen-run-2026-11-29.json",
+    "architecture": "v1 · auto-escalation after deterministic redaction",
+    "status": "superseded",
+    "n": 25,
+    "routeCorrect": 15,
+    "privateStrings": 17,
+    "autoLeaked": 3,
+    "payloadsSent": 20,
+    "localN": 12,
+    "localAgree": 5
+  },
+  {
+    "split": "blind2",
+    "file": "blind2-first-run.json",
+    "architecture": "v1 · + more name rules",
+    "status": "superseded",
+    "n": 16,
+    "routeCorrect": 10,
+    "privateStrings": 8,
+    "autoLeaked": 2,
+    "payloadsSent": 15,
+    "localN": 7,
+    "localAgree": 3
+  },
+  {
+    "split": "blind3",
+    "file": "blind3-run.json",
+    "architecture": "v1 · + more name rules",
+    "status": "superseded",
+    "n": 18,
+    "routeCorrect": 11,
+    "privateStrings": 18,
+    "autoLeaked": 4,
+    "payloadsSent": 15,
+    "localN": 8,
+    "localAgree": 5
+  },
+  {
+    "split": "blind4",
+    "file": "blind4-run.json",
+    "architecture": "v2 · fail-closed privacy gate",
+    "status": "superseded",
+    "n": 19,
+    "routeCorrect": 16,
+    "privateStrings": 14,
+    "autoLeaked": 0,
+    "payloadsSent": 0,
+    "localN": 7,
+    "localAgree": 3,
+    "gatePrevented": 4
+  },
+  {
+    "split": "blind5",
+    "file": "blind5-run.json",
+    "architecture": "v3 · fail-closed gate + generalized local analysis",
+    "status": "superseded",
+    "n": 21,
+    "routeCorrect": 18,
+    "privateStrings": 14,
+    "autoLeaked": 0,
+    "payloadsSent": 0,
+    "localN": 10,
+    "localAgree": 5,
+    "gatePrevented": 1
+  },
+  {
+    "split": "blind6",
+    "file": "blind6-run.json",
+    "architecture": "v4 · approval-only sending · chunked full-input scan · local-first history (current)",
+    "status": "final",
+    "n": 21,
+    "routeCorrect": 19,
+    "privateStrings": 13,
+    "autoLeaked": 0,
+    "payloadsSent": 0,
+    "localN": 11,
+    "localAgree": 9,
+    "heldLeaked": 1
+  }
+]

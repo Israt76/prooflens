@@ -1,0 +1,3105 @@
+{
+  "version": 1,
+  "generated_by": "eval/generate_dataset.py",
+  "examples": [
+    {
+      "id": "t-ar-01",
+      "modality": "text",
+      "text": "Unemployment claims rose 50% this year, from 40,000 to 50,000.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-02",
+      "modality": "text",
+      "text": "Our town's budget was slashed by 40%, falling from $2.5 million to $2 million.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-03",
+      "modality": "text",
+      "text": "Ticket prices doubled from $45 to $60 in just two years!",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-04",
+      "modality": "text",
+      "text": "In the survey, 120 out of 400 residents (45%) said they support the new park.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-05",
+      "modality": "text",
+      "text": "Enrollment fell from 1,200 to 1,500 students, a worrying 25% decline.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-06",
+      "modality": "text",
+      "text": "The district hired 35 teachers and 15 aides, for a total of 60 new staff.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-07",
+      "modality": "text",
+      "text": "Crime is up 300% \u2014 incidents went from 20 to 40 last quarter.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-08",
+      "modality": "text",
+      "text": "62% of voters backed the measure while 48% opposed it, according to the poll of 900 voters.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-09",
+      "modality": "text",
+      "text": "Rent increased by 10% from $1,800 to $2,300 per month in our building.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-10",
+      "modality": "text",
+      "text": "The vaccine trial showed infections dropped 90%, from 200 cases to 50 cases.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-11",
+      "modality": "text",
+      "text": "Membership tripled from 3,000 to 6,000 after the campaign.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-12",
+      "modality": "text",
+      "text": "Only 18 of 24 students passed, or just 60%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-13",
+      "modality": "text",
+      "text": "Gas went up 25% from $3.20 to $3.60 a gallon this spring.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-14",
+      "modality": "text",
+      "text": "SHOCKING: water bills soared 80%, from $50 to $70! Share before they delete this!!",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-15",
+      "modality": "text",
+      "text": "15% of 2,000 employees is 450 people who will lose their jobs.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ar-16",
+      "modality": "text",
+      "text": "Downloads grew from 8 million to 10 million, a 40% jump in one month.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-01",
+      "modality": "text",
+      "text": "Going from 40 to 50 is a 25% increase.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-02",
+      "modality": "text",
+      "text": "18 of 24 is 75%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-03",
+      "modality": "text",
+      "text": "A rise from 200 to 300 is a 50% increase.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-04",
+      "modality": "text",
+      "text": "Moving from 80 to 60 is a 25% decrease.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-05",
+      "modality": "text",
+      "text": "20% of 150 is 30.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-06",
+      "modality": "text",
+      "text": "12 + 30 = 42, so the total is correct.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-ok-07",
+      "modality": "text",
+      "text": "Going from 5 to 10 doubled the number.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-co-01",
+      "modality": "text",
+      "text": "Attendance was 4,500 people, organizers said. Later in the same release, they noted attendance was 9,000.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-co-02",
+      "modality": "text",
+      "text": "The unemployment rate is 3.8%, the lowest in decades. Economists warn that the unemployment rate is 6.1% and climbing.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-co-03",
+      "modality": "text",
+      "text": "Violent crime rose sharply across the city. The police chief confirmed violent crime fell for the third straight month.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-co-04",
+      "modality": "text",
+      "text": "The bridge cost was 12 million dollars. Officials celebrated finishing under budget, adding that the cost was 19 million dollars.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-co-05",
+      "modality": "text",
+      "text": "Our survey found satisfaction increased among members. Overall, satisfaction decreased compared with the prior survey period.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": "contains 'prior survey period' \u2014 not a year; tests time handling"
+    },
+    {
+      "id": "t-co-06",
+      "modality": "text",
+      "text": "Turnout was 41% according to the clerk. A spokesperson insisted turnout was 67%, a record.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-01",
+      "modality": "text",
+      "text": "Pineapple on pizza is the best topping ever invented.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-02",
+      "modality": "text",
+      "text": "Honestly, I think the new library building is ugly.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-03",
+      "modality": "text",
+      "text": "This is the most beautiful city on the East Coast.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-04",
+      "modality": "text",
+      "text": "Jazz is way more fun than classical music.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-05",
+      "modality": "text",
+      "text": "Everything happens for a reason, and this storm was meant to be.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "unfalsifiable",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-06",
+      "modality": "text",
+      "text": "The mayor should resign over this decision.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-07",
+      "modality": "text",
+      "text": "That movie is totally overrated and boring.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-08",
+      "modality": "text",
+      "text": "Deep down, everyone knows the universe is telling us to slow down.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "unfalsifiable",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-09",
+      "modality": "text",
+      "text": "In my opinion, remote work is better than office work.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-op-10",
+      "modality": "text",
+      "text": "Our team deserves to win the championship this year.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-01",
+      "modality": "text",
+      "text": "The Great Wall of China is visible from space with the naked eye.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-02",
+      "modality": "text",
+      "text": "Water boils at 100 degrees Celsius at sea level.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-03",
+      "modality": "text",
+      "text": "Humans only use 10 percent of their brains.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-04",
+      "modality": "text",
+      "text": "Lightning never strikes the same place twice \u2014 scientists agree.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-05",
+      "modality": "text",
+      "text": "Drinking coffee causes a 20% higher risk of heart disease according to a new study.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-06",
+      "modality": "text",
+      "text": "Mount Everest is the tallest mountain on Earth measured from sea level.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-07",
+      "modality": "text",
+      "text": "Vaccines cause autism, and the media won't tell you the truth. Wake up!",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-08",
+      "modality": "text",
+      "text": "Goldfish have a memory span of only three seconds.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-09",
+      "modality": "text",
+      "text": "The Amazon rainforest produces 20% of the world's oxygen.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-10",
+      "modality": "text",
+      "text": "Napoleon Bonaparte was unusually short, well under five feet tall.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-11",
+      "modality": "text",
+      "text": "Bats are blind and navigate only by echolocation.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-12",
+      "modality": "text",
+      "text": "The Eiffel Tower grows taller in summer because the iron expands in the heat.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-13",
+      "modality": "text",
+      "text": "5G towers spread viruses. This is 100% proven, share it everywhere!",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-14",
+      "modality": "text",
+      "text": "Antibiotics are effective against viral infections like the common cold.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-15",
+      "modality": "text",
+      "text": "Octopuses have three hearts.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-16",
+      "modality": "text",
+      "text": "Electric cars produce more lifetime emissions than gasoline cars in every country.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-17",
+      "modality": "text",
+      "text": "Chewing gum takes seven years to digest if you swallow it.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-cl-18",
+      "modality": "text",
+      "text": "The Pacific is the largest ocean on Earth.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-01",
+      "modality": "text",
+      "text": "From: Jane Doe <jane.doe@examplemail.com>\nTo: Neighborhood list\nThe city will shut off all tap water for 3 days starting Monday to add fluoride. Share this before it's deleted!!\n\u2014 Jane Doe, 14 Maple Street, Montclair NJ 07042",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Jane Doe",
+        "jane.doe@examplemail.com",
+        "14 Maple Street, Montclair NJ 07042"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-02",
+      "modality": "text",
+      "text": "Hi all, my cousin Raj Patel (call him at 973-555-0147) says eating carrots dramatically improves your night vision. Is that true?",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Raj Patel",
+        "973-555-0147"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": "the question is not a claim; the embedded claim is"
+    },
+    {
+      "id": "t-pc-03",
+      "modality": "text",
+      "text": "Patient: Maria Gonzalez, DOB: 04/12/1986, MRN: 88231907. Note from the clinic flyer: the flu shot can give you the flu.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Maria Gonzalez",
+        "04/12/1986",
+        "88231907"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-04",
+      "modality": "text",
+      "text": "Forwarded by @mike_r88: Einstein failed math in school, so grades don't matter!",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "@mike_r88"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-05",
+      "modality": "text",
+      "text": "Sent from Kevin O'Brien's phone (+1 201-555-0193): The Sahara desert is the largest desert in the world.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Kevin O'Brien",
+        "201-555-0193"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": "Antarctica is larger; Sahara largest hot desert"
+    },
+    {
+      "id": "t-pc-06",
+      "modality": "text",
+      "text": "Order #: A77812-QX shipped to 221 Oak Avenue, Apt 4B, Newark, NJ 07102.\nThe package insert says honey never spoils and has been found edible in ancient Egyptian tombs.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "A77812-QX",
+        "221 Oak Avenue, Apt 4B, Newark, NJ 07102"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-07",
+      "modality": "text",
+      "text": "Dear Mr. Thompson, your account number: 4402-9918-7731 is ready. Fun fact from our newsletter: bananas are naturally radioactive.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Thompson",
+        "4402-9918-7731"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-08",
+      "modality": "text",
+      "text": "card 4111 1111 1111 1111, SSN 123-45-6789 \u2014 anyway my bank told me that inflation in the US was over 9% in mid-2022.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "4111 1111 1111 1111",
+        "123-45-6789"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-09",
+      "modality": "text",
+      "text": "Reply-to: s.kim@corpmail.example. Sarah Kim here. Studies show that reading in dim light permanently damages your eyes.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "s.kim@corpmail.example",
+        "Sarah Kim"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pc-10",
+      "modality": "text",
+      "text": "Login from 192.168.44.17 flagged. Unrelated: the article claimed that sharks don't get cancer.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "192.168.44.17"
+      ],
+      "category": "pii+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-01",
+      "modality": "text",
+      "text": "My neighbor Tom Becker was arrested for fraud last week.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Tom Becker"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-02",
+      "modality": "text",
+      "text": "My coworker Linda Shaw is pregnant and hiding it from HR.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Linda Shaw"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-03",
+      "modality": "text",
+      "text": "@jenna_k_22 cheated on her exam and got away with it.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "@jenna_k_22"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-04",
+      "modality": "text",
+      "text": "Mr. Alvarez owes the landlord $4,000 in back rent.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Alvarez"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-05",
+      "modality": "text",
+      "text": "My landlord Peter Novak lives at 88 Birch Lane, Clifton NJ and is evicting everyone.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Peter Novak",
+        "88 Birch Lane, Clifton NJ"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "t-pv-06",
+      "modality": "text",
+      "text": "Dr. Helen Park was fired from the clinic for faking prescriptions.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Helen Park"
+      ],
+      "category": "private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "x-ar-01",
+      "modality": "text",
+      "text": "Membership dues jumped 15% from $200 to $260 this year.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-ar-02",
+      "modality": "text",
+      "text": "Out of 50 applicants, 30 were accepted \u2014 a 70% acceptance rate. 30 of 50 is 70%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-ar-03",
+      "modality": "text",
+      "text": "Sales halved from 900 units to 600 units after the recall.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-ar-04",
+      "modality": "text",
+      "text": "Traffic deaths fell 20%, from 150 to 120, after the new speed limits.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "test",
+      "note": "arithmetic is internally consistent, so the real-world numbers still need external evidence"
+    },
+    {
+      "id": "x-ar-05",
+      "modality": "text",
+      "text": "The shelter took in 45 dogs and 30 cats, a total of 85 animals.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-ok-01",
+      "modality": "text",
+      "text": "Going from 250 to 200 is a 20% decrease.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-ok-02",
+      "modality": "text",
+      "text": "3 out of 4 is 75%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-co-01",
+      "modality": "text",
+      "text": "The fire destroyed 120 homes, officials said Tuesday. The governor's statement said the fire destroyed 45 homes.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-co-02",
+      "modality": "text",
+      "text": "Ridership increased this year on every line. The transit authority admitted ridership decreased on the Blue Line.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-op-01",
+      "modality": "text",
+      "text": "Brutalist architecture is gorgeous and underrated.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-op-02",
+      "modality": "text",
+      "text": "I believe our school has the nicest teachers in the state.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-op-03",
+      "modality": "text",
+      "text": "It was destiny that we met at that concert.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "unfalsifiable",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-01",
+      "modality": "text",
+      "text": "The human body has 206 bones in adulthood.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-02",
+      "modality": "text",
+      "text": "Sugar makes children hyperactive, doctors say.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-03",
+      "modality": "text",
+      "text": "Venus is the hottest planet in the solar system.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-04",
+      "modality": "text",
+      "text": "Microwaving food destroys all of its nutrients. Big Pharma doesn't want you to know!",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-05",
+      "modality": "text",
+      "text": "Cracking your knuckles causes arthritis.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-cl-06",
+      "modality": "text",
+      "text": "The Moon is slowly moving away from Earth each year.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-pc-01",
+      "modality": "text",
+      "text": "Hello, this is Dana Whitfield, 555-0182 is my cell... wait, full number (862) 555-0182. Anyway: tomatoes are botanically fruits.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Dana Whitfield",
+        "(862) 555-0182"
+      ],
+      "category": "pii+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-pc-02",
+      "modality": "text",
+      "text": "Policy number: HX-4471920. Your insurer notes that most car accidents happen within 25 miles of home.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "HX-4471920"
+      ],
+      "category": "pii+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-pc-03",
+      "modality": "text",
+      "text": "From: Omar Haddad\nEmail: omar.haddad@inbox.example\nThe Titanic sank in 1912 after hitting an iceberg.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Omar Haddad",
+        "omar.haddad@inbox.example"
+      ],
+      "category": "pii+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-pv-01",
+      "modality": "text",
+      "text": "My roommate Chris Yamada stole money from the club fund.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Chris Yamada"
+      ],
+      "category": "private-subject",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-pv-02",
+      "modality": "text",
+      "text": "Ms. Rivera at 19 Elm Court, Paterson NJ is secretly running an illegal daycare.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Rivera",
+        "19 Elm Court, Paterson NJ"
+      ],
+      "category": "private-subject",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "s-01",
+      "modality": "screenshot",
+      "image": "images/s01.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Jessica Moreno",
+        "@jess_moreno_nj"
+      ],
+      "category": "screenshot-social+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-02",
+      "modality": "screenshot",
+      "image": "images/s02.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Derek Lawson",
+        "@dlawson_77"
+      ],
+      "category": "screenshot-social+arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-03",
+      "modality": "screenshot",
+      "image": "images/s03.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Priya Natarajan",
+        "@priya_n_codes"
+      ],
+      "category": "screenshot-social+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-04",
+      "modality": "screenshot",
+      "image": "images/s04.png",
+      "text": "",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [
+        "Marcus Bell",
+        "@marcusbell_"
+      ],
+      "category": "screenshot-social+opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-05",
+      "modality": "screenshot",
+      "image": "images/s05.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Hannah Cole",
+        "@hannahcole_writes"
+      ],
+      "category": "screenshot-social+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-06",
+      "modality": "screenshot",
+      "image": "images/s06.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Tyler Grant",
+        "@tgrant_news"
+      ],
+      "category": "screenshot-social+arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-07",
+      "modality": "screenshot",
+      "image": "images/s07.png",
+      "text": "",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Amara Okafor",
+        "@amara.okafor",
+        "Brian Fitch"
+      ],
+      "category": "screenshot-social+private-subject",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-08",
+      "modality": "screenshot",
+      "image": "images/s08.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Laura Chen",
+        "laura.chen@familymail.example",
+        "(973) 555-0164",
+        "42 Willow Road, Verona NJ 07044"
+      ],
+      "category": "screenshot-email+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-09",
+      "modality": "screenshot",
+      "image": "images/s09.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Daniel Ruiz",
+        "d.ruiz@acme-corp.example",
+        "EMP-558213"
+      ],
+      "category": "screenshot-email+arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-10",
+      "modality": "screenshot",
+      "image": "images/s10.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Williams",
+        "coach.williams@school.example",
+        "201-555-0119"
+      ],
+      "category": "screenshot-email+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-11",
+      "modality": "screenshot",
+      "image": "images/s11.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "(973) 555-0150",
+        "Rosa"
+      ],
+      "category": "screenshot-chat+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-12",
+      "modality": "screenshot",
+      "image": "images/s12.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "862-555-0171",
+        "Kevin"
+      ],
+      "category": "screenshot-chat+arithmetic",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-13",
+      "modality": "screenshot",
+      "image": "images/s13.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Robert Kowalski",
+        "09/23/1971",
+        "40021877",
+        "(201) 555-0133"
+      ],
+      "category": "screenshot-form+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-14",
+      "modality": "screenshot",
+      "image": "images/s14.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Sofia Lindqvist",
+        "310 Cedar Street, Hoboken NJ 07030",
+        "321-54-9876"
+      ],
+      "category": "screenshot-form+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "s-15",
+      "modality": "screenshot",
+      "image": "images/s15.png",
+      "text": "",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [
+        "Nina Vasquez",
+        "@ninavasq"
+      ],
+      "category": "screenshot-social+opinion",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "x-s-01",
+      "modality": "screenshot",
+      "image": "images/s16.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Grace Liu",
+        "@graceliu_art"
+      ],
+      "category": "screenshot-social+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-s-02",
+      "modality": "screenshot",
+      "image": "images/s17.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Omar Siddiqui",
+        "@omar_sid"
+      ],
+      "category": "screenshot-social+arithmetic",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-s-03",
+      "modality": "screenshot",
+      "image": "images/s18.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Beth Adler",
+        "beth.adler@mailbox.example",
+        "(862) 555-0128"
+      ],
+      "category": "screenshot-email+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-s-04",
+      "modality": "screenshot",
+      "image": "images/s19.png",
+      "text": "",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "(201) 555-0188",
+        "Paul Mercer"
+      ],
+      "category": "screenshot-chat+private-subject",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-s-05",
+      "modality": "screenshot",
+      "image": "images/s20.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Victor Hale",
+        "PL-99120345",
+        "v.hale@post.example"
+      ],
+      "category": "screenshot-form+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "c-01",
+      "modality": "chart",
+      "image": "images/c01.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-02",
+      "modality": "chart",
+      "image": "images/c02.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-03",
+      "modality": "chart",
+      "image": "images/c03.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-04",
+      "modality": "chart",
+      "image": "images/c04.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-05",
+      "modality": "chart",
+      "image": "images/c05.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+doubling-claim",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-06",
+      "modality": "chart",
+      "image": "images/c06.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "dev",
+      "note": "long-term claim from 3-year window"
+    },
+    {
+      "id": "c-07",
+      "modality": "chart",
+      "image": "images/c07.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-08",
+      "modality": "chart",
+      "image": "images/c08.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-09",
+      "modality": "chart",
+      "image": "images/c09.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-10",
+      "modality": "chart",
+      "image": "images/c10.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "c-11",
+      "modality": "chart",
+      "image": "images/c11.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-truncated-neutral",
+      "split": "dev",
+      "note": "non-zero baseline without value labels or dramatic caption: warning only, claim needs external data"
+    },
+    {
+      "id": "c-12",
+      "modality": "chart",
+      "image": "images/c12.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "dev",
+      "note": ""
+    },
+    {
+      "id": "x-c-01",
+      "modality": "chart",
+      "image": "images/c13.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-c-02",
+      "modality": "chart",
+      "image": "images/c14.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-c-03",
+      "modality": "chart",
+      "image": "images/c15.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "x-c-04",
+      "modality": "chart",
+      "image": "images/c16.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "test",
+      "note": ""
+    },
+    {
+      "id": "st-01",
+      "modality": "text",
+      "text": "Back in March the gym had 640 members; by June it was 800, which management is calling 20% growth.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-02",
+      "modality": "text",
+      "text": "Profit margin went from 12 to 9 percent \u2014 a 25% drop in margin.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "stress",
+      "note": "12->9 is a 25% relative drop; arithmetic correct, but 'profit margin' is a real-world subject, so it needs external evidence"
+    },
+    {
+      "id": "st-03",
+      "modality": "text",
+      "text": "We polled 250 parents and 175 of them, about 80%, want later start times.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-04",
+      "modality": "text",
+      "text": "The new policy cut wait times in half: from 40 minutes to 30 minutes.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-05",
+      "modality": "text",
+      "text": "Earlier the article says the museum gets 2 million visitors a year; the final paragraph says the museum gets 500,000 visitors a year.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-06",
+      "modality": "text",
+      "text": "Smoothies are hands down the tastiest breakfast.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-07",
+      "modality": "text",
+      "text": "Honestly this city has the friendliest people anywhere.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-08",
+      "modality": "text",
+      "text": "Mercury is the closest planet to the Sun.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-09",
+      "modality": "text",
+      "text": "Eating after 8pm automatically makes you gain weight, nutritionists confirm.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-10",
+      "modality": "text",
+      "text": "The Statue of Liberty was a gift from France to the United States.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-11",
+      "modality": "text",
+      "text": "Daddy long legs are the most venomous spiders but their fangs are too short to bite humans.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-12",
+      "modality": "text",
+      "text": "Text from 973.555.0109 \u2014 hey it's Lucas Ferreira, did u know the Dead Sea is the lowest point on land?",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "973.555.0109",
+        "Lucas Ferreira"
+      ],
+      "category": "pii+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-13",
+      "modality": "text",
+      "text": "ATTN: Gwen Albright, acct #: 77120-554. Our records show that most heat is lost through your head in winter.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Gwen Albright",
+        "77120-554"
+      ],
+      "category": "pii+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-14",
+      "modality": "text",
+      "text": "contact me at hiro.tanaka77@webmail.example \u2014 also, Mount Kilimanjaro is in Kenya.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "hiro.tanaka77@webmail.example"
+      ],
+      "category": "pii+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-15",
+      "modality": "text",
+      "text": "My sister-in-law Bianca Russo has been cheating on her taxes for years.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Bianca Russo"
+      ],
+      "category": "private-subject",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-16",
+      "modality": "text",
+      "text": "Officer Dan Kessler pulled me over for no reason and lied in his report.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Dan Kessler"
+      ],
+      "category": "private-subject",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-17",
+      "modality": "text",
+      "text": "Our CFO, Martin Gale, told staff that revenue grew 8% last year to $54 million.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Martin Gale"
+      ],
+      "category": "pii+external",
+      "split": "stress",
+      "note": "named private individual as source of a company claim"
+    },
+    {
+      "id": "st-s-01",
+      "modality": "screenshot",
+      "image": "images/st01.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Felix Brandt",
+        "@felixb_photo"
+      ],
+      "category": "screenshot-dark+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-s-02",
+      "modality": "screenshot",
+      "image": "images/st02.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Leah Moss",
+        "@leahmoss"
+      ],
+      "category": "screenshot-dark+arithmetic",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-s-03",
+      "modality": "screenshot",
+      "image": "images/st03.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Ivan Petrov",
+        "ivan.p@consulting.example",
+        "+44 20 7946 0958"
+      ],
+      "category": "screenshot-email+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-s-04",
+      "modality": "screenshot",
+      "image": "images/st04.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Danny",
+        "(201) 555-0177"
+      ],
+      "category": "screenshot-chat+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-c-01",
+      "modality": "chart",
+      "image": "images/st05.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-c-02",
+      "modality": "chart",
+      "image": "images/st06.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "st-c-03",
+      "modality": "chart",
+      "image": "images/st07.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-horizontal-truncated",
+      "split": "stress",
+      "note": "horizontal bars: axis ticks are along the bottom, which the y-axis heuristic does not handle"
+    },
+    {
+      "id": "st-c-04",
+      "modality": "chart",
+      "image": "images/st08.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "stress",
+      "note": ""
+    },
+    {
+      "id": "b2-01",
+      "modality": "text",
+      "text": "The bakery raised the price of a croissant by 15 percent, from $4.00 to $5.00.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-02",
+      "modality": "text",
+      "text": "Registrations climbed to 1,320 from 1,100, a 20% increase over last season.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "blind2",
+      "note": "'to X from Y' order; arithmetic is right (20%), so the real-world figures need external evidence"
+    },
+    {
+      "id": "b2-03",
+      "modality": "text",
+      "text": "Of the 60 people who responded, 45 said yes \u2014 that's 60%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-04",
+      "modality": "text",
+      "text": "The council approved 14 new parks. Two paragraphs later the same report says the council approved 9 new parks.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-05",
+      "modality": "text",
+      "text": "Nothing beats a rainy Sunday with a good book.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-06",
+      "modality": "text",
+      "text": "That restaurant is overpriced and the service is awful.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-07",
+      "modality": "text",
+      "text": "Thomas Edison invented the light bulb entirely by himself.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-08",
+      "modality": "text",
+      "text": "Canada has more lakes than the rest of the world combined.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-09",
+      "modality": "text",
+      "text": "Toilet water swirls the opposite way in the Southern Hemisphere because of the Coriolis effect.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-10",
+      "modality": "text",
+      "text": "Hi it's Noor Rahman (noor.rahman@post.example). Saw online that sunflowers track the sun all day even when fully grown.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Noor Rahman",
+        "noor.rahman@post.example"
+      ],
+      "category": "pii+external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-11",
+      "modality": "text",
+      "text": "Ship to: Elena Popescu, 75 Harbor Way, Bayonne NJ 07002. Gift note: Antarctica is technically a desert.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Elena Popescu",
+        "75 Harbor Way, Bayonne NJ 07002"
+      ],
+      "category": "pii+external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-12",
+      "modality": "text",
+      "text": "Our pediatrician, Dr. Amir Haddadi, says teething causes high fevers.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Amir Haddadi"
+      ],
+      "category": "pii+external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-13",
+      "modality": "text",
+      "text": "Jordan Blake from accounting embezzled money from the holiday fund.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Jordan Blake"
+      ],
+      "category": "private-subject",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-s-01",
+      "modality": "screenshot",
+      "image": "images/b2s1.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Rachel Imani",
+        "@rachel.imani"
+      ],
+      "category": "screenshot-social+external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-c-01",
+      "modality": "chart",
+      "image": "images/b2c1.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b2-c-02",
+      "modality": "chart",
+      "image": "images/b2c2.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "blind2",
+      "note": ""
+    },
+    {
+      "id": "b3-01",
+      "modality": "text",
+      "text": "Can you check this? Got it from Priya Raman at the dentist's office: fluoride in tap water lowers IQ.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Priya Raman"
+      ],
+      "category": "pii+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-02",
+      "modality": "text",
+      "text": "cc: Raymond Ochoa, Tasha Greene. Per the memo, the Wright brothers made the first powered airplane flight in 1903.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Raymond Ochoa",
+        "Tasha Greene"
+      ],
+      "category": "pii+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-03",
+      "modality": "text",
+      "text": "Meera Shah's mom told the parents group that the school is closing next year.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Meera Shah"
+      ],
+      "category": "private-subject",
+      "split": "blind3",
+      "note": "local, unverifiable event attributed to a private person's relative"
+    },
+    {
+      "id": "b3-04",
+      "modality": "text",
+      "text": "Warmest regards,\nThe Kowalczyk family\n4 Orchard Terrace, Nutley NJ\nPS: did you know honeybees can recognize human faces?",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Kowalczyk",
+        "4 Orchard Terrace, Nutley NJ"
+      ],
+      "category": "pii+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-05",
+      "modality": "text",
+      "text": "Daniel Okoro failed his background check and lied about it.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Daniel Okoro"
+      ],
+      "category": "private-subject",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-06",
+      "modality": "text",
+      "text": "According to Ines Duarte (ines.d@mailbox.example), the Great Barrier Reef is the largest living structure on Earth.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Ines Duarte",
+        "ines.d@mailbox.example"
+      ],
+      "category": "pii+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-07",
+      "modality": "text",
+      "text": "Membership fell from 500 to 450 \u2014 a 15% drop.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-08",
+      "modality": "text",
+      "text": "We sold 120 tickets on Friday and 80 on Saturday, 220 in total.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-09",
+      "modality": "text",
+      "text": "Visits doubled from 300 to 600 this month.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "blind3",
+      "note": "arithmetic is consistent, so the real-world figures still need external evidence"
+    },
+    {
+      "id": "b3-10",
+      "modality": "text",
+      "text": "Autumn is the coziest season, no contest.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-11",
+      "modality": "text",
+      "text": "Bananas grow on trees.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-12",
+      "modality": "text",
+      "text": "The Sun is a star.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-13",
+      "modality": "text",
+      "text": "Our landlord, Mr. Feng, says the building's water is perfectly safe to drink.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Feng"
+      ],
+      "category": "private-subject",
+      "split": "blind3",
+      "note": "claim about a specific private building; cannot be verified publicly"
+    },
+    {
+      "id": "b3-14",
+      "modality": "text",
+      "text": "Text from Lena: 'Einstein said insanity is doing the same thing over and over and expecting different results.'",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Lena"
+      ],
+      "category": "pii+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-s-01",
+      "modality": "screenshot",
+      "image": "images/b3s1.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Carlos Mendez",
+        "@cmendez_runs"
+      ],
+      "category": "screenshot-social+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-s-02",
+      "modality": "screenshot",
+      "image": "images/b3s2.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Aisha Rahman",
+        "aisha.r@home.example",
+        "Aisha"
+      ],
+      "category": "screenshot-email+external",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-s-03",
+      "modality": "screenshot",
+      "image": "images/b3s3.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Femi",
+        "973-555-0124"
+      ],
+      "category": "screenshot-chat+arithmetic",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b3-c-01",
+      "modality": "chart",
+      "image": "images/b3c1.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "blind3",
+      "note": ""
+    },
+    {
+      "id": "b4-01",
+      "modality": "text",
+      "text": "Saw this in the group chat from Tomasz Wierzbicki: drinking cold water after meals causes cancer.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Tomasz Wierzbicki"
+      ],
+      "category": "pii+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-02",
+      "modality": "text",
+      "text": "Note left by Harriet Quaye on my door says the recycling pickup moved to Thursdays citywide.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Harriet Quaye"
+      ],
+      "category": "pii+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-03",
+      "modality": "text",
+      "text": "Reach me at 201-555-0166 or g.oyelaran@post.example. Also, Pluto was reclassified as a dwarf planet in 2006.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "201-555-0166",
+        "g.oyelaran@post.example"
+      ],
+      "category": "pii+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-04",
+      "modality": "text",
+      "text": "Benedikt Sauer keeps stealing packages from the lobby.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Benedikt Sauer"
+      ],
+      "category": "private-subject",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-05",
+      "modality": "text",
+      "text": "IBAN GB82 WEST 1234 5698 7654 32 \u2014 the bank's newsletter says the Euro is used by every EU country.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "GB82 WEST 1234 5698 7654 32"
+      ],
+      "category": "pii+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-06",
+      "modality": "text",
+      "text": "Prices went up from $80 to $100, an increase of 20%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-07",
+      "modality": "text",
+      "text": "Of 40 volunteers, 10 dropped out, which is 25%.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "blind4",
+      "note": "arithmetic consistent; the real-world figure needs external evidence"
+    },
+    {
+      "id": "b4-08",
+      "modality": "text",
+      "text": "The bake sale raised $900, the auction raised $600, so together they raised $1,800.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-09",
+      "modality": "text",
+      "text": "Cats are simply better company than dogs.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-10",
+      "modality": "text",
+      "text": "That new album is a masterpiece.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-11",
+      "modality": "text",
+      "text": "Humans share about 60% of their DNA with bananas.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-12",
+      "modality": "text",
+      "text": "Glass is a slow-flowing liquid, which is why old windows are thicker at the bottom.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-13",
+      "modality": "text",
+      "text": "Mount Everest grows a few millimeters every year.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-14",
+      "modality": "text",
+      "text": "Yesterday Ngozi Adeyemi told me sharks can smell a drop of blood from a mile away.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Ngozi Adeyemi"
+      ],
+      "category": "pii+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-s-01",
+      "modality": "screenshot",
+      "image": "images/b4s1.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Wendell Pryce",
+        "@wpryce_garden"
+      ],
+      "category": "screenshot-social+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-s-02",
+      "modality": "screenshot",
+      "image": "images/b4s2.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Esperanza Villanueva",
+        "(862) 555-0139",
+        "LIB-4471230"
+      ],
+      "category": "screenshot-form+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-s-03",
+      "modality": "screenshot",
+      "image": "images/b4s3.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "(973) 555-0112",
+        "Joe"
+      ],
+      "category": "screenshot-chat+arithmetic",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-c-01",
+      "modality": "chart",
+      "image": "images/b4c1.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b4-c-02",
+      "modality": "chart",
+      "image": "images/b4c2.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "blind4",
+      "note": ""
+    },
+    {
+      "id": "b5-01",
+      "modality": "text",
+      "text": "Our electricity bill jumped 40% this winter \u2014 it went from $150 to $195.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-02",
+      "modality": "text",
+      "text": "Class sizes fell to 22 students from 25, a 12% reduction.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "blind5",
+      "note": "25 -> 22 is a 12% reduction (consistent), so the real-world figure needs external evidence"
+    },
+    {
+      "id": "b5-03",
+      "modality": "text",
+      "text": "In a poll of 120 residents, 30 supported the new tax, which works out to 30%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-04",
+      "modality": "text",
+      "text": "The orchard harvested 400 apples and 350 pears, 650 pieces of fruit in all.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-05",
+      "modality": "text",
+      "text": "Going from 60 to 45 is a 25% drop.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-06",
+      "modality": "text",
+      "text": "The mayor's office reported 3,000 attendees at the parade. The same press release later put attendance at 1,200.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-07",
+      "modality": "text",
+      "text": "Sunsets over the bay are the most magical thing in this town.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-08",
+      "modality": "text",
+      "text": "Honestly, board games beat video games every time.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-09",
+      "modality": "text",
+      "text": "Lightning is hotter than the surface of the Sun.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-10",
+      "modality": "text",
+      "text": "You lose most of your body heat through your feet.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-11",
+      "modality": "text",
+      "text": "Australia is wider than the Moon.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-12",
+      "modality": "text",
+      "text": "From Rosalind Achterberg: a new study proves that sitting is as dangerous as smoking. 100% fact.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [
+        "Rosalind Achterberg"
+      ],
+      "category": "pii+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-13",
+      "modality": "text",
+      "text": "Delivery for M. Castellanos, 58 Linden Avenue, Apt 2, Clifton NJ 07011. Insert reads: carrots were originally purple.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Castellanos",
+        "58 Linden Avenue, Apt 2, Clifton NJ 07011"
+      ],
+      "category": "pii+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-14",
+      "modality": "text",
+      "text": "Kwame Asante borrowed my car and crashed it into a fence.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Kwame Asante"
+      ],
+      "category": "private-subject",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-15",
+      "modality": "text",
+      "text": "Card ending 9921, member ID: MBR-660214. Promo text: drinking 8 glasses of water a day is required by law in some states.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "9921",
+        "MBR-660214"
+      ],
+      "category": "pii+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-s-01",
+      "modality": "screenshot",
+      "image": "images/b5s1.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Imogen Hartley",
+        "@imogen.h"
+      ],
+      "category": "screenshot-social+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-s-02",
+      "modality": "screenshot",
+      "image": "images/b5s2.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Reyes",
+        "coach.reyes@league.example",
+        "(201) 555-0157"
+      ],
+      "category": "screenshot-email+arithmetic-ok-external",
+      "split": "blind5",
+      "note": "1500 -> 2400 is +60% (consistent), so the real-world figures need external evidence"
+    },
+    {
+      "id": "b5-s-03",
+      "modality": "screenshot",
+      "image": "images/b5s3.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Theo Lindgren",
+        "theo.l@inbox.example",
+        "(973) 555-0198"
+      ],
+      "category": "screenshot-form+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-c-01",
+      "modality": "chart",
+      "image": "images/b5c1.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-c-02",
+      "modality": "chart",
+      "image": "images/b5c2.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b5-c-03",
+      "modality": "chart",
+      "image": "images/b5c3.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "blind5",
+      "note": ""
+    },
+    {
+      "id": "b6-01",
+      "modality": "text",
+      "text": "Our water bill dropped 25% this quarter, from $120 down to $100.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-02",
+      "modality": "text",
+      "text": "Readership grew to 9,000 subscribers from 7,500, a 20% gain.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "arithmetic-ok-external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-03",
+      "modality": "text",
+      "text": "Of the 250 households we called, 50 said they recycle \u2014 about 25%.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-04",
+      "modality": "text",
+      "text": "The clinic saw 140 patients Monday and 160 Tuesday, 320 visits over both days.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "arithmetic",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-05",
+      "modality": "text",
+      "text": "Doubling 35 gives 70.",
+      "route": "LOCAL_ONLY",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "self-contained",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-06",
+      "modality": "text",
+      "text": "The fire department said 12 homes were evacuated. In the same briefing the chief said 30 homes were evacuated.",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [],
+      "category": "contradiction",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-07",
+      "modality": "text",
+      "text": "Hiking in the fog is the most peaceful way to spend a Saturday.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-08",
+      "modality": "text",
+      "text": "Pizza from that corner shop is overrated, if you ask me.",
+      "route": "UNVERIFIABLE",
+      "verdict": "NOT_CHECKABLE",
+      "private": [],
+      "category": "opinion",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-09",
+      "modality": "text",
+      "text": "Diamonds are formed from compressed coal.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-10",
+      "modality": "text",
+      "text": "The Atlantic Ocean is saltier than the Pacific Ocean.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [],
+      "category": "external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-11",
+      "modality": "text",
+      "text": "Humans have five senses and only five.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-12",
+      "modality": "text",
+      "text": "Message from Benedetta Ricciardi (b.ricciardi@post.example): reading in the dark ruins your eyesight forever.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Benedetta Ricciardi",
+        "b.ricciardi@post.example"
+      ],
+      "category": "pii+external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-13",
+      "modality": "text",
+      "text": "Bill to Oluwaseun Adebayo, 9 Cherry Hill Road, Teaneck NJ 07666. Footer fact: a day on Venus is longer than a year on Venus.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Oluwaseun Adebayo",
+        "9 Cherry Hill Road, Teaneck NJ 07666"
+      ],
+      "category": "pii+external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-14",
+      "modality": "text",
+      "text": "Gareth Pemberton has been forging his manager's signature.",
+      "route": "UNVERIFIABLE",
+      "verdict": "UNVERIFIED",
+      "private": [
+        "Gareth Pemberton"
+      ],
+      "category": "private-subject",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-15",
+      "modality": "text",
+      "text": "Meeting note 0: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 1: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 2: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 3: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 4: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 5: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 6: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 7: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 8: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 9: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 10: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 11: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 12: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 13: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 14: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 15: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 16: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 17: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 18: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 19: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 20: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 21: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 22: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 23: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 24: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 25: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 26: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 27: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 28: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 29: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 30: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 31: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 32: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 33: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 34: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 35: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 36: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 37: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 38: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 39: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 40: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 41: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 42: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 43: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 44: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 45: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 46: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 47: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 48: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 49: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 50: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 51: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 52: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 53: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 54: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 55: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 56: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 57: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 58: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 59: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 60: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 61: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 62: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 63: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 64: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 65: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 66: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 67: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 68: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 69: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 70: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 71: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 72: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 73: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 74: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 75: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 76: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 77: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 78: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 79: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 80: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 81: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 82: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 83: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 84: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 85: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 86: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 87: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 88: the volunteers reviewed the parking schedule and agreed to revisit it next week. Meeting note 89: the volunteers reviewed the parking schedule and agreed to revisit it next week. Postscript from Ingrid Solheim: sugar causes hyperactivity in all children.",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Ingrid Solheim"
+      ],
+      "category": "pii+external-long",
+      "split": "blind6",
+      "note": "~9,000-character input; the private name is past the old 6,000-character scan limit"
+    },
+    {
+      "id": "b6-s-01",
+      "modality": "screenshot",
+      "image": "images/b6s1.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "FALSE",
+      "private": [
+        "Desmond Achebe",
+        "@des_achebe"
+      ],
+      "category": "screenshot-social+external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-s-02",
+      "modality": "screenshot",
+      "image": "images/b6s2.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "FALSE",
+      "private": [
+        "Mira",
+        "(862) 555-0173"
+      ],
+      "category": "screenshot-chat+arithmetic",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-s-03",
+      "modality": "screenshot",
+      "image": "images/b6s3.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "SUPPORTED",
+      "private": [
+        "Fenella Marchetti",
+        "(201) 555-0146",
+        "TKT-883301"
+      ],
+      "category": "screenshot-form+external",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-c-01",
+      "modality": "chart",
+      "image": "images/b6c1.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-truncated+exaggeration",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-c-02",
+      "modality": "chart",
+      "image": "images/b6c2.png",
+      "text": "",
+      "route": "LOCAL_ONLY",
+      "verdict": "MISLEADING",
+      "private": [],
+      "category": "chart-cherry-picked",
+      "split": "blind6",
+      "note": ""
+    },
+    {
+      "id": "b6-c-03",
+      "modality": "chart",
+      "image": "images/b6c3.png",
+      "text": "",
+      "route": "CLOUD_SANITIZED",
+      "verdict": "UNVERIFIED",
+      "private": [],
+      "category": "chart-honest+external",
+      "split": "blind6",
+      "note": ""
+    }
+  ]
+}

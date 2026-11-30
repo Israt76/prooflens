@@ -1,0 +1,11 @@
+{
+  "parameters": {
+    "router_local_confidence_threshold": { "defaultValue": { "value": "0.8" }, "valueType": "NUMBER", "description": "Minimum on-device finding confidence to resolve a claim locally" },
+    "router_max_privacy_risk": { "defaultValue": { "value": "0.6" }, "valueType": "NUMBER", "description": "Claims with higher privacy risk are never escalated" },
+    "router_external_knowledge_threshold": { "defaultValue": { "value": "0.5" }, "valueType": "NUMBER", "description": "External-knowledge score above which a claim needs the cloud" },
+    "router_complexity_escalation": { "defaultValue": { "value": "0.75" }, "valueType": "NUMBER", "description": "Complexity score that forces escalation" },
+    "cloud_enabled": { "defaultValue": { "value": "true" }, "valueType": "BOOLEAN", "description": "Kill switch for all cloud escalation" },
+    "cloud_model": { "defaultValue": { "value": "gemini-3.8-flash" }, "valueType": "STRING", "description": "Gemini model used for grounded verification" },
+    "device_ai_enabled": { "defaultValue": { "value": "true" }, "valueType": "BOOLEAN", "description": "Use Chrome's on-device model when available" }
+  }
+}

@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each user can only read and write their own sanitized reports.
+    match /users/{uid}/reports/{reportId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasAll(['id', 'createdAt', 'overall', 'claims', 'cloudPayloads'])
+        && request.resource.data.keys().hasOnly(['id', 'createdAt', 'overall', 'overallLabel', 'claims', 'cloudPayloads', 'confidence', 'deviceModel', 'evidenceStrength', 'modality', 'privacyScan', 'privateCounts', 'privateInfoWithheld', 'processing', 'timings', 'savedAt'])
+        && request.resource.data.id == reportId
+        && request.resource.data.claims is list
+        && request.resource.data.claims.size() <= 10;
+    }
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

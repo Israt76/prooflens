@@ -1,0 +1,40 @@
+{
+  "name": "prooflens",
+  "version": "1.0.0",
+  "description": "ProofLens — privacy-first hybrid AI claim verification (Firebase AI Logic, on-device + cloud)",
+  "scripts": {
+    "setup:assets": "node scripts/copy-ocr-assets.mjs",
+    "predev": "npm run setup:assets",
+    "dev": "vite",
+    "prebuild": "npm run setup:assets",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dataset": "python3 eval/generate_dataset.py",
+    "eval": "tsx eval/run-eval.ts",
+    "deploy": "npm run build && firebase deploy",
+    "audit:privacy": "tsx eval/privacy-audit.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "firebase": "^13.4.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "puppeteer-core": "^25.19.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  }
+}
